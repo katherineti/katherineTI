@@ -64,8 +64,8 @@ Aquí algunos de los sistemas que he diseñado y desarrollado:
 
 | Frontend | Backend | Base de Datos | Herramientas |
 | :--- | :--- | :--- | :--- |
-| Angular 19 / Next.js 15 | Python / Flask / Nest.js / Node.js / PHP | PostgreSQL / MySQL / SQLite / SQLServer  | Git / GitHub |
-| React (Vite) / TypeScript | Drizzle ORM (NestJS), SQLAlchemy (Python) | SQL Optimization | Expo / Docker |
+| Bootstrap / Angular 19 / Next.js 15 | Python / Flask / Nest.js / Node.js / PHP | PostgreSQL / MySQL / SQLite / SQL Server  | Git / GitHub / Visual Studio Code |
+| React (Vite) / TypeScript | Drizzle ORM (NestJS), SQLAlchemy (Python) | Amazon DynamoDB, MongoDB | SonarQube / Asana / Jira / Azure DevOps |
 
 ---
 
