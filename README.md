@@ -1,5 +1,5 @@
 # ¡Hola! Soy Katherine Gutiérrez 👋
-**Full-stack Developer | Estudiante de Ingeniería de Informática**
+Full-stack Developer | Estudiante de Ingeniería de Informática**
 
 ---
 
