@@ -9,8 +9,8 @@ Desarrolladora de software orientada al ecosistema **JavaScript/TypeScript** y *
 
 - 🌍 **Ubicación:** Caracas, Venezuela
 - 🎓 **Educación:** T.S.U. en Informática (ISUM) | Ingeniería en Informática (UAH - Último semestre)
-- ⚡ **Stack Principal:** Angular 19, NestJS, Next.js 15, Tailwind CSS, PostgreSQL
-- 🛠️ **Otras Tecnologías:** Python, Flask, React (Vite)
+- ⚡ **Stack Principal:** Angular 19, NestJS, Tailwind CSS, PostgreSQL
+- 🛠️ **Otras Tecnologías:** Python, Flask, Next.js 15, React (Vite)
 
 ### 💻 **Tecnologías y Herramientas**
 
