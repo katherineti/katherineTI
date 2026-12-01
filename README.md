@@ -80,11 +80,12 @@ Aquí algunos de los sistemas que he diseñado y desarrollado:
   
 ---
 
-### **IA**  
-* #### Gemini, ChatGPT, V0, Firebase, VS Code con IA, Copilot, Lovable, Base44, FlutterFlow, Readdy
+### **Inteligencia Artificial**  
+* #### Gemini, ChatGPT, V0, Firebase, Copilot, Lovable, Base44, FlutterFlow, Readdy, , VS Code con IA
   
 ---
-•	Despliegue:
+
+### **Despliegue**  
 * #### Vercel, Render
 
 ---
