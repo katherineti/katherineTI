@@ -5,11 +5,25 @@
 
 ### **Sobre mí** 🚀
 
-Soy una desarrolladora apasionada por el ecosistema de **JavaScript/TypeScript**. Me enfoco en construir aplicaciones robustas, escalables y con una excelente experiencia de usuario, aplicando arquitecturas modernas y optimización de datos.
+Desarrolladora de software orientada al ecosistema **JavaScript/TypeScript** y **Python**. Me especializo en la construcción de aplicaciones web y móviles robustas, escalables y orientadas a la optimización de datos y excelente experiencia de usuario.
 
-* 🌍 Basada en: **Caracas, Venezuela**
-* 🎓 T.S.U. en Informática (2016-2019) | Ingeniería de Informática (UAH).
-* ⚡ Stack principal: **Angular 19 + Nest.js + PostgreSQL**.
+- 🌍 **Ubicación:** Caracas, Venezuela
+- 🎓 **Educación:** T.S.U. en Informática (ISUM) | Ingeniería en Informática (UAH - Último semestre)
+- ⚡ **Stack Principal:** Angular 19, NestJS, Next.js 15, Tailwind CSS, PostgreSQL
+- 🛠️ **Otras Tecnologías:** Python, Flask, React (Vite)
+  
+---
+
+### 💻 **Tecnologías y Herramientas**
+
+| Categoría | Tecnologías |
+| :--- | :--- |
+| **Frontend** | Angular 19, Next.js 15, React, React Native (Expo), TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap 5, Shadcn/UI |
+| **Backend** | NestJS, Node.js, Python (Flask), PHP, Express |
+| **Bases de Datos & ORM** | PostgreSQL, MySQL, SQLite, SQL Server, Drizzle ORM, SQLAlchemy |
+| **Pruebas & Calidad** | Jest, Karma, Jasmine, Postman, SonarQube, Interceptores NestJS/Angular, Exception Filters |
+| **Herramientas & Cloud** | Git, GitHub, Vercel, Render, VS Code, Figma, Jira, Asana, Azure DevOps |
+| **Herramientas de IA** | Google Genkit AI, OpenAI API, Gemini, GitHub Copilot |
 
 ---
 
