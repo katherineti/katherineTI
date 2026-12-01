@@ -80,6 +80,7 @@ Aquí algunos de los sistemas que he diseñado y desarrollado:
 * **LinkedIn:** [linkedin.com/in/katherine-gutiérrez](https://www.linkedin.com/in/katherine-guti%C3%A9rrez-891048153) 
 * **GitHub:** [@katherineti](https://github.com/katherineti)
 * **Torre.io:** [katherinegutierrez6](https://torre.ai/Revisa%20mi%20genoma%20en%20Torre.ai:%20https://torre.ai/s/cH7hnTfBfB)
+* **WhatsApp:** [+58 412-2284017](https://wa.me/584122284017?text=Hola%20Katherine%2C%20vi%20tu%20perfil%20y%20quer%C3%ADa%20contactarte.)
 * **Correo:** [katherineti1609@gmail.com](mailto:katherineti1609@gmail.com)
 
 <p align="left">
