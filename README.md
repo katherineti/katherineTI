@@ -1,5 +1,5 @@
 # ¡Hola! Soy Katherine Gutiérrez 👋
-Full-stack Developer | Estudiante de Ingeniería de Informática**
+**Full-stack Developer | Estudiante de Ingeniería de Informática**
 
 ---
 
@@ -11,8 +11,6 @@ Desarrolladora de software orientada al ecosistema **JavaScript/TypeScript** y *
 - 🎓 **Educación:** T.S.U. en Informática (ISUM) | Ingeniería en Informática (UAH - Último semestre)
 - ⚡ **Stack Principal:** Angular 19, NestJS, Next.js 15, Tailwind CSS, PostgreSQL
 - 🛠️ **Otras Tecnologías:** Python, Flask, React (Vite)
-  
----
 
 ### 💻 **Tecnologías y Herramientas**
 
