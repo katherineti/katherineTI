@@ -23,7 +23,7 @@ Desarrolladora de software orientada al ecosistema **JavaScript/TypeScript** y *
 | **Bases de Datos & ORM** | PostgreSQL, MySQL, SQLite, SQL Server, MongoDB, DynamoDB. Drizzle ORM (NestJS), SQLAlchemy (Python) |
 | **Pruebas & Calidad** | Jest, Karma, Jasmine, Postman, SonarQube, Interceptores NestJS/Angular, Exception Filters, Werkzeug Debugger de Flask |
 | **Herramientas & Cloud** | Git, GitHub, Vercel, Render, VS Code, Figma, Jira, Asana, Azure DevOps |
-| **Herramientas de IA** | Gemini, ChatGPT, V0, Firebase, Copilot, Lovable, Base44, FlutterFlow, Readdy, , VS Code con IA |
+| **Herramientas de IA** | Gemini, ChatGPT, V0, Firebase, Copilot, Lovable, Base44, FlutterFlow, Readdy, VS Code con IA |
 
 ---
 
@@ -71,36 +71,6 @@ Aquí algunos de los sistemas que he diseñado y desarrollado:
     * **Descripción:** Interfaz moderna de e-learning que prioriza la navegación intuitiva a través de carruseles dinámicos y un flujo de autenticación optimizado.
     * **Tecnologías:** **HTML5, CSS3, JavaScript (DOM/Regex), Bootstrap 5**.
     * **Repositorio:** [Star Courses (GitHub)](https://github.com/katherineti/star-courses)
-
----
-
-### **Tecnologías que utilizo** 💻
-
-| Frontend | Backend | Base de Datos | Herramientas |
-| :--- | :--- | :--- | :--- |
-| Bootstrap / Angular 19 / Next.js 15 / TypeScript | Python / Flask / Nest.js / Node.js / PHP | PostgreSQL / MySQL / SQLite / SQL Server  | Figma / Git / GitHub / Visual Studio Code |
-| React (Vite) / HTML / CCS / SCS / SASS / XML / Wordpress | Drizzle ORM (NestJS), SQLAlchemy (Python) | Amazon DynamoDB, MongoDB | SonarQube / Asana / Jira / Azure DevOps / Bugzilla / Slack |
-
-
----
-
-### **Depuración**
-* #### NestJS Logger, VS Code Debugger, Angular DevTools (Extensión), Chrome DevTools, Interceptores, Exception Filters, Werkzeug Debugger de Flask.
-  
----
-
-### **Testing** 	 
-* #### Postman, SonarQube, Jest / Karma + Jasmine, Logs de PHP y servidor.
-  
----
-
-### **Inteligencia Artificial**  
-* #### Gemini, ChatGPT, V0, Firebase, Copilot, Lovable, Base44, FlutterFlow, Readdy, , VS Code con IA
-  
----
-
-### **Despliegue**  
-* #### Vercel, Render
 
 ---
 
