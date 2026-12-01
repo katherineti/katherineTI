@@ -18,12 +18,12 @@ Desarrolladora de software orientada al ecosistema **JavaScript/TypeScript** y *
 
 | Categoría | Tecnologías |
 | :--- | :--- |
-| **Frontend** | Angular 19, Next.js 15, React, React Native (Expo), TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap 5, Shadcn/UI |
+| **Frontend** | Angular 19, Next.js 15, React (Vite), TypeScript, JavaScript, HTML5, CSS3, SCS, SASS, Tailwind CSS, Bootstrap 6, Shadcn/UI |
 | **Backend** | NestJS, Node.js, Python (Flask), PHP, Express |
-| **Bases de Datos & ORM** | PostgreSQL, MySQL, SQLite, SQL Server, Drizzle ORM, SQLAlchemy |
-| **Pruebas & Calidad** | Jest, Karma, Jasmine, Postman, SonarQube, Interceptores NestJS/Angular, Exception Filters |
+| **Bases de Datos & ORM** | PostgreSQL, MySQL, SQLite, SQL Server, MongoDB, DynamoDB. Drizzle ORM (NestJS), SQLAlchemy (Python) |
+| **Pruebas & Calidad** | Jest, Karma, Jasmine, Postman, SonarQube, Interceptores NestJS/Angular, Exception Filters, Werkzeug Debugger de Flask |
 | **Herramientas & Cloud** | Git, GitHub, Vercel, Render, VS Code, Figma, Jira, Asana, Azure DevOps |
-| **Herramientas de IA** | Google Genkit AI, OpenAI API, Gemini, GitHub Copilot |
+| **Herramientas de IA** | Gemini, ChatGPT, V0, Firebase, Copilot, Lovable, Base44, FlutterFlow, Readdy, , VS Code con IA |
 
 ---
 
