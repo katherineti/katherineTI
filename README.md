@@ -64,15 +64,28 @@ Aquí algunos de los sistemas que he diseñado y desarrollado:
 
 | Frontend | Backend | Base de Datos | Herramientas |
 | :--- | :--- | :--- | :--- |
-| Bootstrap / Angular 19 / Next.js 15 | Python / Flask / Nest.js / Node.js / PHP | PostgreSQL / MySQL / SQLite / SQL Server  | Git / GitHub / Visual Studio Code |
-| React (Vite) / TypeScript | Drizzle ORM (NestJS), SQLAlchemy (Python) | Amazon DynamoDB, MongoDB | SonarQube / Asana / Jira / Azure DevOps |
+| Bootstrap / Angular 19 / Next.js 15 / TypeScript | Python / Flask / Nest.js / Node.js / PHP | PostgreSQL / MySQL / SQLite / SQL Server  | Figma / Git / GitHub / Visual Studio Code |
+| React (Vite) / HTML / CCS / SCS / SASS / XML / Wordpress | Drizzle ORM (NestJS), SQLAlchemy (Python) | Amazon DynamoDB, MongoDB | SonarQube / Asana / Jira / Azure DevOps / Bugzilla / Slack |
+
 
 ---
 
+### **Depuración**
+* #### NestJS Logger, VS Code Debugger, Angular DevTools (Extensión), Chrome DevTools, Interceptores, Exception Filters, Werkzeug Debugger de Flask.
+  
+---
 
-### **IA** 
+### **Testing** 	 
+* #### Postman, SonarQube, Jest / Karma + Jasmine, Logs de PHP y servidor.
+  
+---
 
-* #### Gemini, V0, Firebase, VS Code con IA, Copilot, Lovable, Base44, FlutterFlow, Readdy
+### **IA**  
+* #### Gemini, ChatGPT, V0, Firebase, VS Code con IA, Copilot, Lovable, Base44, FlutterFlow, Readdy
+  
+---
+•	Despliegue:
+* #### Vercel, Render
 
 ---
 
