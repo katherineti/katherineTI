@@ -64,7 +64,7 @@ Aquí algunos de los sistemas que he diseñado y desarrollado:
 
 | Frontend | Backend | Base de Datos | Herramientas |
 | :--- | :--- | :--- | :--- |
-| Angular 19 / Next.js 15 | Nest.js / Node.js / Python, Flask | PostgreSQL / MySQL | Git / GitHub |
+| Angular 19 / Next.js 15 | Python / Flask / Nest.js / Node.js / PHP | PostgreSQL / MySQL / SQLite / SQLServer  | Git / GitHub |
 | React (Vite) / TypeScript | Drizzle ORM (NestJS), SQLAlchemy (Python) | SQL Optimization | Expo / Docker |
 
 ---
@@ -72,7 +72,7 @@ Aquí algunos de los sistemas que he diseñado y desarrollado:
 
 ### **IA** 
 
-* #### Gemini, Claude, V0, Firebase, VS Code con IA, Copilot, Lovable, Base44, FlutterFlow, Readdy
+* #### Gemini, V0, Firebase, VS Code con IA, Copilot, Lovable, Base44, FlutterFlow, Readdy
 
 ---
 
