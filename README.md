@@ -30,6 +30,11 @@ Desarrolladora de software orientada al ecosistema **JavaScript/TypeScript** y *
 
 Aquí algunos de los sistemas que he diseñado y desarrollado:
 
+* #### **Tienda Digital Flask Sqlite** <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="18" height="18"> 
+    * **Descripción:** Tienda digital web construida con Python (Flask), SQLite y Bootstrap 6 para la venta y gestión administrativa (CRUD con autenticación) de cursos de programación.
+    * **Tecnologías:** **Python,Flask,SQLAlchemy,SQLite,flask_login**.
+    * **Enlaces:** [Repositorio en GitHub](https://github.com/katherineti/tienda-digital-flask-sqlite) | [Despliegue](https://tienda-digital-flask-sqlite.onrender.com/)
+
 * #### **Gastos Vampiro - Rastreador de Suscripciones** <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="18" height="18"> 
     * **Descripción:** Aplicación de escritorio en Python que te ayuda a rastrear y controlar esos pagos mensuales repetitivos (como Netflix o Spotify) que consumen tu dinero en silencio.
     * **Características:** Añade/elimina suscripciones, calcula automáticamente el gasto mensual, proyecta el gasto anual estimado y exporta tus reportes directamente a PDF.
