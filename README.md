@@ -19,7 +19,7 @@ Desarrolladora de software orientada al ecosistema **JavaScript/TypeScript** y *
 | **Frontend** | Angular 19, Next.js 15, React (Vite), TypeScript, JavaScript, HTML5, CSS3, SCS, SASS, Tailwind CSS, Bootstrap 6, Shadcn/UI |
 | **Backend** | NestJS, Node.js, Python (Flask), PHP, Express |
 | **CMS** | WordPress |
-| **Bases de Datos & ORM** | PostgreSQL, MySQL, SQLite, SQL Server, MongoDB, DynamoDB, Drizzle ORM (NestJS), SQLAlchemy (Python) |
+| **Bases de Datos & ORM** | PostgreSQL, MySQL, SQLite, SQL Server, MongoDB, Amazon DynamoDB, Drizzle ORM (NestJS), SQLAlchemy (Python) |
 | **Pruebas & Calidad** | Jest, Karma, Jasmine, Postman, SonarQube, Interceptores NestJS/Angular, Exception Filters, Werkzeug Debugger de Flask |
 | **Herramientas & Cloud** | Git, GitHub, Vercel, Render, VS Code, Figma, Jira, Asana, Azure DevOps, AWS Lambda y Amazon S3 |
 | **Herramientas de IA** | Gemini, ChatGPT, V0, Firebase, Copilot, Lovable, Base44, FlutterFlow, Readdy, VS Code con IA |
