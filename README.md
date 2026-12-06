@@ -30,6 +30,11 @@ Desarrolladora de software orientada al ecosistema **JavaScript/TypeScript** y *
 
 Aquí algunos de los sistemas que he diseñado y desarrollado:
 
+* #### **Katherine Gutierrez - Currículum y Portafolio** <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="18" height="18">
+  * **Descripción:** Sitio web responsivo de currículum y portafolio con cambio de tema claro/oscuro y descarga dinámica del CV en formato PDF.
+  * **Tecnologías:** **Python, Flask, Bootstrap, HTML5, CSS3, JavaScript, FPDF, pytest**.
+  * **Enlaces:** [Repositorio en GitHub](https://github.com/katherineti/katherine-cv) | [Despliegue](https://katherine-cv.onrender.com/)
+
 * #### **Tienda Digital Flask Sqlite** <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="18" height="18"> 
     * **Descripción:** Tienda digital web construida con Python (Flask), SQLite y Bootstrap 6 para la venta y gestión administrativa (CRUD con autenticación) de cursos de programación.
     * **Tecnologías:** **Python,Flask,SQLAlchemy,SQLite,flask_login**.
